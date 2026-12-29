@@ -1,8 +1,8 @@
 # OmeTV Virtual Camera Unblock
 
 > [!IMPORTANT]
-> This script moved to [sobakintech/userscripts](https://github.com/sobakintech/userscripts#ometv-virtual-camera-unblock). This repo is archived and gets no more updates.
-> [Install it from there](https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-unblock.user.js). If you already have it installed, it switches over by itself with the next update.
+> This script moved to [sobakintech/userscripts](https://github.com/sobakintech/userscripts/tree/main/ometv-unblock). This repo is archived and gets no more updates.
+> [Install it from there](https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-unblock/ometv-unblock.user.js). If you already have it installed, it switches over by itself with the next update.
 
 A userscript that lets you use OBS and other virtual cameras on [ome.tv](https://ome.tv), which
 normally rejects them as "virtual" and blocks your camera. Your real device names are kept as-is, with
@@ -29,7 +29,7 @@ others.
   Tampermonkey.
 
 **2. Install the script.** Open
-[ometv-unblock.user.js](https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-unblock.user.js)
+[ometv-unblock.user.js](https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-unblock/ometv-unblock.user.js)
 Your userscript manager will show its install page, where you click **Install**.
 Updates then arrive automatically.
 
